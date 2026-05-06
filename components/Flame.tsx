@@ -17,14 +17,18 @@ const SIZES: Record<FlameSize, { width: string; aspect: string }> = {
  */
 export function Flame({
   size = "lg",
+  width: widthOverride,
   glow = true,
   className = "",
 }: {
   size?: FlameSize;
+  width?: string;          // explicit width override (any CSS length)
   glow?: boolean;
   className?: string;
 }) {
-  const { width, aspect } = SIZES[size];
+  const preset = SIZES[size];
+  const width = widthOverride ?? preset.width;
+  const { aspect } = preset;
   const uid = useId().replace(/:/g, "");
   const idCore = `flame-core-${uid}`;
   const idMantle = `flame-mantle-${uid}`;
