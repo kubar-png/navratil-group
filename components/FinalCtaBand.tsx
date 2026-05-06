@@ -24,7 +24,7 @@ export function FinalCtaBand() {
       {/* decorative flame in the background */}
       <div
         aria-hidden
-        className="absolute -right-12 lg:right-0 -bottom-8 opacity-50 pointer-events-none"
+        className="absolute -right-4 lg:right-0 -bottom-6 lg:-bottom-8 opacity-50 pointer-events-none"
       >
         <Flame size="md" />
       </div>

@@ -24,7 +24,7 @@ export function FilterPills({
           <Link
             key={opt.slug}
             href={href}
-            className={`inline-flex items-center px-[14px] py-[8px] font-mono uppercase tracking-[0.18em] transition-colors duration-200 border ${
+            className={`inline-flex items-center px-[16px] py-[12px] min-h-[44px] font-mono uppercase tracking-[0.18em] transition-colors duration-200 border ${
               isActive
                 ? "bg-copper text-paper border-copper"
                 : "bg-transparent text-paper-soft border-[var(--color-line)] hover:text-paper hover:border-[var(--color-line-strong)]"

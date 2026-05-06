@@ -80,20 +80,20 @@ export function Footer() {
                   {item.href ? (
                     <a
                       href={item.href}
-                      className="text-paper hover:text-copper transition-colors"
+                      className="block py-[10px] min-h-[44px] flex items-center text-paper hover:text-copper transition-colors"
                       style={{
                         fontSize: "var(--text-body-sm)",
-                        lineHeight: 1.6,
+                        lineHeight: 1.5,
                       }}
                     >
                       {item.label}
                     </a>
                   ) : (
                     <span
-                      className="text-paper-soft"
+                      className="block py-[10px] flex items-center text-paper-soft"
                       style={{
                         fontSize: "var(--text-body-sm)",
-                        lineHeight: 1.6,
+                        lineHeight: 1.5,
                       }}
                     >
                       {item.label}

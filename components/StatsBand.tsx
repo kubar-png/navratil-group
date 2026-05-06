@@ -8,7 +8,7 @@ const STATS = [
 export function StatsBand({ className = "" }: { className?: string }) {
   return (
     <dl
-      className={`grid grid-cols-2 lg:grid-cols-4 gap-6 pt-10 mt-auto border-t border-[var(--color-line)] ${className}`}
+      className={`grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 pt-10 mt-auto border-t border-[var(--color-line)] ${className}`}
     >
       {STATS.map((s) => (
         <div key={s.label} className="flex flex-col gap-[6px]">

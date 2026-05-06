@@ -19,7 +19,7 @@ export function PageHero({
   showFlame?: boolean;
 }) {
   return (
-    <section className="relative pt-[96px] lg:pt-[128px] pb-[64px] lg:pb-[96px] px-6 lg:px-16 overflow-hidden">
+    <section className="relative pt-[80px] lg:pt-[128px] pb-[48px] lg:pb-[96px] px-6 lg:px-16 overflow-hidden">
       {/* atmosphere — fades into the page below so there's no edge */}
       <div
         aria-hidden
@@ -37,7 +37,7 @@ export function PageHero({
       {showFlame && (
         <div
           aria-hidden
-          className="absolute -right-10 -bottom-12 opacity-60 pointer-events-none lg:opacity-90"
+          className="absolute -right-4 -bottom-6 lg:-right-10 lg:-bottom-12 opacity-60 pointer-events-none lg:opacity-90"
         >
           <Flame size="md" />
         </div>

@@ -8,7 +8,7 @@ import { Flame } from "./Flame";
 export function FlameStage({ className = "" }: { className?: string }) {
   return (
     <section
-      className={`relative block h-full w-full overflow-hidden border-l border-[var(--color-line)] ${className}`}
+      className={`relative h-full w-full overflow-hidden border-l border-[var(--color-line)] ${className}`}
       style={{
         background:
           "radial-gradient(110% 80% at 70% 100%, #0E1530 0%, var(--color-ink) 60%)",

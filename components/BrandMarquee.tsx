@@ -17,7 +17,7 @@ export function BrandMarquee() {
         </span>
         <a
           href="/znacky"
-          className="font-mono uppercase tracking-[0.18em] text-paper-soft hover:text-copper transition-colors border-b border-transparent hover:border-copper pb-[2px]"
+          className="inline-flex items-center min-h-[44px] px-2 -mx-2 font-mono uppercase tracking-[0.18em] text-paper-soft hover:text-copper transition-colors border-b border-transparent hover:border-copper"
           style={{ fontSize: "var(--text-mono-sm)" }}
         >
           Všechny značky →
@@ -26,7 +26,7 @@ export function BrandMarquee() {
 
       <div className="relative motion-safe:[mask-image:linear-gradient(to_right,transparent_0,black_5%,black_95%,transparent_100%)]">
         <ul
-          className="flex items-center gap-[64px] whitespace-nowrap motion-safe:[animation:marquee_50s_linear_infinite] hover:[animation-play-state:paused] motion-reduce:flex-wrap motion-reduce:justify-center"
+          className="flex items-center gap-[40px] sm:gap-[64px] whitespace-nowrap motion-safe:[animation:marquee_50s_linear_infinite] hover:[animation-play-state:paused] motion-reduce:flex-wrap motion-reduce:justify-center"
           aria-label="Servisované značky"
         >
           {row.map((b, i) => (

@@ -44,7 +44,7 @@
   --text-stat-sm: 26px;
   --text-cta: 13px;
   --text-cta-lg: 15px;
-  --text-lede: 19px;
+  --text-lede: 19px;       /* desktop default; mobile override below */
   --text-body: 17px;
   --text-body-sm: 15px;
   --text-body-xs: 14px;
@@ -194,12 +194,22 @@ h1.hero .num {
   display: flex;
   align-items: center;
   gap: 16px;
+  flex-wrap: wrap;          /* long eyebrow text never forces horizontal overflow */
+  row-gap: 8px;
 }
 .eyebrow::before {
   content: "";
   width: 40px;
   height: 1px;
   background: var(--color-copper);
+  flex-shrink: 0;
+}
+@media (max-width: 640px) {
+  .eyebrow { font-size: 13px; gap: 12px; }
+  .eyebrow::before { width: 32px; }
+
+  /* Tighter lede on narrow viewports — 19px wraps too tight at 375 px */
+  :root { --text-lede: 17px; }
 }
 
 /* ───── Buttons ───── */
@@ -230,7 +240,8 @@ h1.hero .num {
 
 /* ───── Pill ───── */
 .pill {
-  padding: 9px 14px;
+  padding: 12px 16px;
+  min-height: 44px;        /* WCAG touch-target floor */
   background: var(--color-copper);
   color: var(--color-paper);
   font-family: var(--font-mono);

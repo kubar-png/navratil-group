@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 
 const BASE =
-  "inline-flex items-center px-[14px] py-[9px] bg-copper text-paper font-mono uppercase font-semibold no-underline transition-colors duration-200 hover:bg-copper-hot";
+  "inline-flex items-center px-[16px] py-[12px] min-h-[44px] bg-copper text-paper font-mono uppercase font-semibold no-underline transition-colors duration-200 hover:bg-copper-hot";
 const SIZE = "text-[var(--text-mono-sm)] tracking-[0.16em]";
 
 export function Pill({
